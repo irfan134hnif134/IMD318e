@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Collection | Francis.Co</title>
+    <meta name="description" content="Explore the Alley Co. collection." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="collection">
+    <div class="page-shell">
+            <header class="site-header">
+        <div class="header-inner">
+<a href="index.html" class="brand">FRANCIS <span>.CO</span></a>
+          <nav class="main-nav" id="mainNav">
+            <a href="index.html" class="nav-link">Home</a>
+
+            <!-- SHOP MEGA MENU -->
+            <div class="nav-item mega-item" data-menu="shop">
+              <button class="nav-link nav-trigger" aria-expanded="false" aria-haspopup="true">
+                Shop <span class="nav-chevron"></span>
+              </button>
+            </div>
+
+            <!-- COLLECTIONS MEGA MENU -->
+            <div class="nav-item mega-item" data-menu="collections">
+              <button class="nav-link nav-trigger" aria-expanded="false" aria-haspopup="true">
+                Collections <span class="nav-chevron"></span>
+              </button>
+            </div>
+
+            <!-- ABOUT MEGA MENU -->
+            <div class="nav-item mega-item" data-menu="about">
+              <button class="nav-link nav-trigger" aria-expanded="false" aria-haspopup="true">
+                About <span class="nav-chevron"></span>
+              </button>
+            </div>
+
+            <a href="contact.html" class="nav-link">Contact</a>
+          </nav>
+          <div class="header-actions">
+            <button class="icon-button" aria-label="Search" style="display:none;">🔍</button>
+
+            <a href="cart.html" class="icon-button" aria-label="Bag">🛍️<span class="bag-count">0</span></a>
+            <button class="icon-button theme-toggle-button" id="themeToggle" aria-label="Toggle theme">🌙</button>
+            <button class="icon-button mobile-menu-button" aria-label="Open menu">☰</button>
+          </div>
+        </div>
+
+        <!-- MEGA MENU PANELS — full-width, outside header-inner -->
+        <div class="mega-overlay" id="megaOverlay"></div>
+
+        <div class="mega-panel" id="mega-shop" role="region" aria-label="Shop menu">
+          <div class="mega-panel-inner">
+            <div class="mega-col">
+              <p class="mega-col-title">Featured</p>
+              <a class="mega-link" href="shop.html">
+                <span class="mega-link-icon">👕</span>
+                <span>
+                  <strong>Types of Clothes</strong>
+                  <em>Browse our full catalogue</em>
+                </span>
+              </a>
+              <a class="mega-link" href="shop.html#new-arrival">
+                <span class="mega-link-icon">✨</span>
+                <span>
+                  <strong>New Arrivals</strong>
+                  <em>Fresh drops this season</em>
+                </span>
+              </a>
+            </div>
+            <div class="mega-col">
+              <p class="mega-col-title">Offers</p>
+              <a class="mega-link" href="shop.html#limited-offer">
+                <span class="mega-link-icon">🔥</span>
+                <span>
+                  <strong>Limited Offer</strong>
+                  <em>Don't sleep on these deals</em>
+                </span>
+              </a>
+            </div>
+            <div class="mega-col mega-col-highlight">
+              <p class="mega-col-title">SS26 Drop</p>
+              <div class="mega-promo">
+                <div class="mega-promo-badge">NEW</div>
+                <p class="mega-promo-headline">EARLY CITY LIGHT</p>
+                <p class="mega-promo-sub">Spring / Summer 2026 collection now live</p>
+                <a href="shop.html" class="mega-promo-cta">Shop the Drop →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mega-panel" id="mega-collections" role="region" aria-label="Collections menu">
+          <div class="mega-panel-inner">
+            <div class="mega-col">
+              <p class="mega-col-title">Explore</p>
+              <a class="mega-link" href="mixmatch.html">
+                <span class="mega-link-icon">🎨</span>
+                <span>
+                  <strong>Mix and Match</strong>
+                  <em>Build your own look</em>
+                </span>
+              </a>
+            </div>
+            <div class="mega-col">
+              <p class="mega-col-title">Releases</p>
+              <a class="mega-link" href="collection.html#limited-edition">
+                <span class="mega-link-icon">💎</span>
+                <span>
+                  <strong>Limited Edition</strong>
+                  <em>Exclusive pieces, limited run</em>
+                </span>
+              </a>
+            </div>
+            <div class="mega-col mega-col-highlight">
+              <p class="mega-col-title">Lookbook</p>
+              <div class="mega-promo">
+                <div class="mega-promo-badge">LOOKBOOK</div>
+                <p class="mega-promo-headline">CITY AFTER DARK</p>
+                <p class="mega-promo-sub">Street-ready fits for every hour</p>
+                <a href="collection.html" class="mega-promo-cta">View Lookbook →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mega-panel" id="mega-about" role="region" aria-label="About menu">
+          <div class="mega-panel-inner">
+            <div class="mega-col">
+              <p class="mega-col-title">Our Story</p>
+              <a class="mega-link" href="about.html#award">
+                <span class="mega-link-icon">🏆</span>
+                <span>
+                  <strong>Awards</strong>
+                  <em>Recognised for craft &amp; culture</em>
+                </span>
+              </a>
+            </div>
+            <div class="mega-col">
+              <p class="mega-col-title">Connect</p>
+              <a class="mega-link" href="contact.html">
+                <span class="mega-link-icon">✉️</span>
+                <span>
+                  <strong>Contact Us</strong>
+                  <em>We'd love to hear from you</em>
+                </span>
+              </a>
+            </div>
+            <div class="mega-col mega-col-highlight">
+              <p class="mega-col-title">Brand</p>
+              <div class="mega-promo">
+                <div class="mega-promo-badge">EST. 2019</div>
+<p class="mega-promo-headline">FRANCIS.CO</p>
+                <p class="mega-promo-sub">Born on the streets. Made for the city.</p>
+                <a href="about.html" class="mega-promo-cta">Our Story →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </header>
+
+      <div class="mobile-menu" id="mobileMenu">
+        <button class="mobile-menu-close" id="closeMenu">✕</button>
+        <nav class="mobile-nav">
+          <a href="index.html">Home</a>
+          <details class="mobile-dropdown">
+            <summary><a href="shop.html">Shop</a></summary>
+            <div class="dropdown-menu">
+              <a href="shop.html">Types of clothes</a>
+              <a href="shop.html#new-arrival">New arrival</a>
+              <a href="shop.html#limited-offer">Limited offer</a>
+            </div>
+          </details>
+          <details class="mobile-dropdown">
+            <summary><a href="collection.html">Collections</a></summary>
+            <div class="dropdown-menu">
+              <a href="mixmatch.html">Mix and match</a>
+              <a href="collection.html#limited-edition">Limited edition</a>
+            </div>
+          </details>
+          <details class="mobile-dropdown">
+            <summary><a href="about.html">About</a></summary>
+            <div class="dropdown-menu">
+              <a href="about.html#award">Award</a>
+            </div>
+          </details>
+          <a href="contact.html">Contact</a>
+          <a href="cart.html">Cart</a>
+        </nav>
+      </div>
+
+      <main>
+        <section class="page-hero collection-hero">
+          <div class="hero-overlay"></div>
+          <div class="hero-copy">
+            <p class="eyebrow">SS26</p>
+            <h1>EARLY CITY<br />LIGHT</h1>
+          </div>
+        </section>
+
+        <section class="section-block">
+          <div class="collection-list" id="collectionList"></div>
+        </section>
+
+        <section class="banner-section small-banner">
+          <div class="banner-overlay"></div>
+          <div class="banner-copy">
+            <p class="eyebrow accent">THE COLLECTION</p>
+            <h2>SHOP THE LOOK</h2>
+            <a href="shop.html" class="button button-primary">SHOP NOW</a>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="footer-grid">
+          <div>
+            <p class="footer-title">FRANCIS.CO</p>
+            <p class="footer-copy">A streetwear label for people who move before sunrise.</p>
+          </div>
+          <div>
+            <p class="footer-title">SHOP</p>
+            <a href="shop.html">All Products</a>
+            <a href="collection.html">Collections</a>
+          </div>
+          <div>
+            <p class="footer-title">SUPPORT</p>
+            <a href="contact.html">Contact</a>
+            <a href="#">Shipping</a>
+          </div>
+          <div>
+            <p class="footer-title">COMMUNITY</p>
+            <a href="#">Instagram</a>
+            <a href="#">Twitter</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+<p>© 2026 FRANCIS.CO ALL RIGHTS RESERVED.</p>
+          <p>MADE FOR THE ONES WHO WALK BEFORE SUNRISE</p>
+        </div>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

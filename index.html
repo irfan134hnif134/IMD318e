@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FRANCIS.CO Streetwear</title>
+    <meta
+      name="description"
+      content="A static streetwear landing page converted from a React app into plain HTML, CSS, and JavaScript."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="header-inner">
+<a href="#" class="brand">FRANCIS <span>.CO</span></a>
+          <nav class="main-nav" id="mainNav">
+            <a href="index.html" class="nav-link">Home</a>
+
+            <!-- SHOP MEGA MENU -->
+            <div class="nav-item mega-item" data-menu="shop">
+              <button class="nav-link nav-trigger" aria-expanded="false" aria-haspopup="true">
+                Shop <span class="nav-chevron"></span>
+              </button>
+            </div>
+
+            <!-- COLLECTIONS MEGA MENU -->
+            <div class="nav-item mega-item" data-menu="collections">
+              <button class="nav-link nav-trigger" aria-expanded="false" aria-haspopup="true">
+                Collections <span class="nav-chevron"></span>
+              </button>
+            </div>
+
+            <!-- ABOUT MEGA MENU -->
+            <div class="nav-item mega-item" data-menu="about">
+              <button class="nav-link nav-trigger" aria-expanded="false" aria-haspopup="true">
+                About <span class="nav-chevron"></span>
+              </button>
+            </div>
+
+            <a href="contact.html" class="nav-link">Contact</a>
+          </nav>
+          <div class="header-actions">
+            <button class="icon-button" aria-label="Search" style="display:none;">🔍</button>
+
+            <a href="cart.html" class="icon-button" aria-label="Bag">🛍️<span class="bag-count">2</span></a>
+            <button class="icon-button theme-toggle-button" id="themeToggle" aria-label="Toggle theme">🌙</button>
+            <button class="icon-button mobile-menu-button" aria-label="Open menu">☰</button>
+          </div>
+        </div>
+
+        <!-- MEGA MENU PANELS — full-width, outside header-inner -->
+        <div class="mega-overlay" id="megaOverlay"></div>
+
+        <div class="mega-panel" id="mega-shop" role="region" aria-label="Shop menu">
+          <div class="mega-panel-inner">
+            <div class="mega-col">
+              <p class="mega-col-title">Featured</p>
+              <a class="mega-link" href="shop.html">
+                <span class="mega-link-icon">👕</span>
+                <span>
+                  <strong>Types of Clothes</strong>
+                  <em>Browse our full catalogue</em>
+                </span>
+              </a>
+              <a class="mega-link" href="shop.html#new-arrival">
+                <span class="mega-link-icon">✨</span>
+                <span>
+                  <strong>New Arrivals</strong>
+                  <em>Fresh drops this season</em>
+                </span>
+              </a>
+            </div>
+            <div class="mega-col">
+              <p class="mega-col-title">Offers</p>
+              <a class="mega-link" href="shop.html#limited-offer">
+                <span class="mega-link-icon">🔥</span>
+                <span>
+                  <strong>Limited Offer</strong>
+                  <em>Don't sleep on these deals</em>
+                </span>
+              </a>
+            </div>
+            <div class="mega-col mega-col-highlight">
+              <p class="mega-col-title">Francis.Co 26 Drop</p>
+              <div class="mega-promo">
+                <div class="mega-promo-badge">NEW</div>
+                <p class="mega-promo-headline">EARLY CITY LIGHT</p>
+                <p class="mega-promo-sub">Spring / Summer 2026 collection now live</p>
+                <a href="shop.html" class="mega-promo-cta">Shop the Drop →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mega-panel" id="mega-collections" role="region" aria-label="Collections menu">
+          <div class="mega-panel-inner">
+            <div class="mega-col">
+              <p class="mega-col-title">Explore</p>
+              <a class="mega-link" href="collection.html">
+                <span class="mega-link-icon">🎨</span>
+                <span>
+                  <strong>Mix and Match</strong>
+                  <em>Build your own look</em>
+                </span>
+              </a>
+            </div>
+            <div class="mega-col">
+              <p class="mega-col-title">Releases</p>
+              <a class="mega-link" href="collection.html#limited-edition">
+                <span class="mega-link-icon">💎</span>
+                <span>
+                  <strong>Limited Edition</strong>
+                  <em>Exclusive pieces, limited run</em>
+                </span>
+              </a>
+            </div>
+            <div class="mega-col mega-col-highlight">
+              <p class="mega-col-title">Lookbook</p>
+              <div class="mega-promo">
+                <div class="mega-promo-badge">LOOKBOOK</div>
+                <p class="mega-promo-headline">CITY AFTER DARK</p>
+                <p class="mega-promo-sub">Street-ready fits for every hour</p>
+                <a href="collection.html" class="mega-promo-cta">View Lookbook →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mega-panel" id="mega-about" role="region" aria-label="About menu">
+          <div class="mega-panel-inner">
+            <div class="mega-col">
+              <p class="mega-col-title">Our Story</p>
+              <a class="mega-link" href="about.html#award">
+                <span class="mega-link-icon">🏆</span>
+                <span>
+                  <strong>Awards</strong>
+                  <em>Recognised for craft & culture</em>
+                </span>
+              </a>
+            </div>
+            <div class="mega-col">
+              <p class="mega-col-title">Connect</p>
+              <a class="mega-link" href="contact.html">
+                <span class="mega-link-icon">✉️</span>
+                <span>
+                  <strong>Contact Us</strong>
+                  <em>We'd love to hear from you</em>
+                </span>
+              </a>
+            </div>
+            <div class="mega-col mega-col-highlight">
+              <p class="mega-col-title">Brand</p>
+              <div class="mega-promo">
+                <div class="mega-promo-badge">EST. 2019</div>
+                <p class="mega-promo-headline">FRANCIS.CO</p>
+                <p class="mega-promo-sub">Born on the streets. Made for the city.</p>
+                <a href="about.html" class="mega-promo-cta">Our Story →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </header>
+
+      <div class="mobile-menu" id="mobileMenu">
+        <button class="mobile-menu-close" id="closeMenu">✕</button>
+        <nav class="mobile-nav">
+          <a href="index.html">Home</a>
+          <details class="mobile-dropdown">
+            <summary><a href="shop.html">Shop</a></summary>
+            <div class="dropdown-menu">
+              <a href="shop.html">Types of clothes</a>
+              <a href="shop.html#new-arrival">New arrival</a>
+              <a href="shop.html#limited-offer">Limited offer</a>
+            </div>
+          </details>
+          <details class="mobile-dropdown">
+            <summary><a href="collection.html">Collections</a></summary>
+            <div class="dropdown-menu">
+              <a href="collection.html">Mix and match</a>
+              <a href="collection.html#limited-edition">Limited edition</a>
+            </div>
+          </details>
+          <details class="mobile-dropdown">
+            <summary><a href="about.html">About</a></summary>
+            <div class="dropdown-menu">
+              <a href="about.html#award">Award</a>
+            </div>
+          </details>
+          <a href="contact.html">Contact</a>
+          <a href="cart.html">Cart</a>
+        </nav>
+      </div>
+
+      <main>
+        <section class="hero" id="home">
+          <div class="hero-overlay"></div>
+          <div class="hero-content">
+            <p class="eyebrow">SS26 COLLECTION</p>
+            <h1>EARLY</h1>
+            <h1 class="outline">CITY</h1>
+            <h1 class="accent">LIGHT</h1>
+            <div class="hero-actions">
+              <a href="shop.html" class="button button-primary">SHOP NOW</a>
+              <a href="collection.html" class="button button-link">VIEW LOOKBOOK</a>
+            </div>
+          </div>
+          <div class="scroll-hint">
+            <span>SCROLL</span>
+            <span class="scroll-line"></span>
+          </div>
+        </section>
+
+        <section class="ticker" aria-label="Announcement ticker">
+          <div class="ticker-track">
+            <span>FREE SHIPPING ON ORDERS OVER $150</span>
+            <span>★ NEW CONCRETE COLLECTION DROPPING JULY 11</span>
+            <span>★ LIMITED VOID BOMBER — 34 LEFT</span>
+            <span>★ EARLY CITY LIGHT</span>
+            <span>★ AUTHENTIC STREET CULTURE</span>
+            <span>★ MADE FOR THE ONES WHO WALK BEFORE SUNRISE</span>
+            <span>FREE SHIPPING ON ORDERS OVER $150</span>
+            <span>★ NEW CONCRETE COLLECTION DROPPING JULY 11</span>
+          </div>
+        </section>
+
+        <section class="section-block" id="shop">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow muted">FEATURED</p>
+              <h2>NEW ARRIVALS</h2>
+            </div>
+            <a href="#shop" class="button button-text">VIEW ALL →</a>
+          </div>
+
+          <div class="cards-grid">
+            <article class="product-card">
+              <div class="product-thumb" style="background-image:url('https://images.unsplash.com/photo-1532332248682-206cc786359f?w=800&h=1200&fit=crop&auto=format');">
+                <span class="product-tag">NEW DROP</span>
+                <button class="quick-add">QUICK ADD</button>
+              </div>
+              <div class="product-info">
+                <div>
+                  <h3>CONCRETE HOODIE</h3>
+                  <p>ASH GREY</p>
+                </div>
+                <span>$128</span>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-thumb" style="background-image:url('https://images.unsplash.com/photo-1624353656309-8be1a6c457be?w=800&h=1200&fit=crop&auto=format');">
+                <span class="product-tag bestseller">BESTSELLER</span>
+                <button class="quick-add">QUICK ADD</button>
+              </div>
+              <div class="product-info">
+                <div>
+                  <h3>ALLEY OOP TEE</h3>
+                  <p>FADED ORANGE</p>
+                </div>
+                <span>$58</span>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-thumb" style="background-image:url('https://images.unsplash.com/photo-1554925051-f668ed70d520?w=800&h=1200&fit=crop&auto=format');">
+                <span class="product-tag limited">LIMITED</span>
+                <button class="quick-add">QUICK ADD</button>
+              </div>
+              <div class="product-info">
+                <div>
+                  <h3>RUST JACKET</h3>
+                  <p>RUST</p>
+                </div>
+                <span>$198</span>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-thumb" style="background-image:url('https://images.unsplash.com/photo-1514471334649-46a684fb05c9?w=800&h=1200&fit=crop&auto=format');">
+                <button class="quick-add">QUICK ADD</button>
+              </div>
+              <div class="product-info">
+                <div>
+                  <h3>DAWN PARKA</h3>
+                  <p>CHARCOAL</p>
+                </div>
+                <span>$245</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="banner-section">
+          <div class="banner-overlay"></div>
+          <div class="banner-copy">
+            <p class="eyebrow accent">LIMITED RELEASE</p>
+            <h2>VOID BOMBER</h2>
+            <p>Satin MA-1 silhouette. Custom interior lining. Embroidered back panel. 100 pieces worldwide.</p>
+            <div class="banner-actions">
+              <a href="#" class="button button-outline">GET YOURS</a>
+              <span class="subtext">34 REMAINING</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="section-block" id="collection">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow muted">THE RANGE</p>
+              <h2>SHOP ALL</h2>
+            </div>
+          </div>
+
+          <div class="cards-grid four-columns">
+            <article class="product-card">
+              <div class="product-thumb" style="background-image:url('https://images.unsplash.com/photo-1612029938221-a01e8c947edb?w=800&h=1200&fit=crop&auto=format');">
+                <span class="product-tag">NEW DROP</span>
+                <button class="quick-add">QUICK ADD</button>
+              </div>
+              <div class="product-info">
+                <div>
+                  <h3>MORNING KNIT</h3>
+                  <p>WASHED RED</p>
+                </div>
+                <span>$88</span>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-thumb" style="background-image:url('https://images.unsplash.com/photo-1604882767135-b41fac508fff?w=1200&h=800&fit=crop&auto=format');">
+                <button class="quick-add">QUICK ADD</button>
+              </div>
+              <div class="product-info">
+                <div>
+                  <h3>URBAN CARGO</h3>
+                  <p>STONE</p>
+                </div>
+                <span>$145</span>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-thumb" style="background-image:url('https://images.unsplash.com/photo-1586231912972-d0970f9ce787?w=800&h=1200&fit=crop&auto=format');">
+                <span class="product-tag limited">LIMITED</span>
+                <button class="quick-add">QUICK ADD</button>
+              </div>
+              <div class="product-info">
+                <div>
+                  <h3>VOID BOMBER</h3>
+                  <p>BLACK</p>
+                </div>
+                <span>$215</span>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-thumb" style="background-image:url('https://images.unsplash.com/photo-1542141807-bd474f11c313?w=800&h=1200&fit=crop&auto=format');">
+                <button class="quick-add">QUICK ADD</button>
+              </div>
+              <div class="product-info">
+                <div>
+                  <h3>QUIET LONGSLEEVE</h3>
+                  <p>CONCRETE</p>
+                </div>
+                <span>$72</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="about-section" id="about">
+          <div class="about-image"></div>
+          <div class="about-copy">
+            <p class="eyebrow accent">OUR STORY</p>
+            <h2>BORN IN THE<br /><span>ALLEY</span></h2>
+            <p>FRANCIS.CO started in 2019 in a narrow street behind a South Side parking garage. We make clothing for people who know what 5am looks like — before the city wakes, before the noise starts.</p>
+            <a href="#" class="button button-link">READ OUR STORY →</a>
+          </div>
+        </section>
+
+        <section class="newsletter-section">
+          <div class="newsletter-overlay"></div>
+          <div class="newsletter-copy">
+            <p class="eyebrow accent">STAY CONNECTED</p>
+            <h2>GET THE DROP</h2>
+            <p>First access to new releases, limited drops, and early city dispatches.</p>
+            <form id="newsletterForm" class="newsletter-form">
+              <input type="email" id="emailInput" placeholder="your@email.com" required />
+              <button type="submit" class="button button-primary">JOIN UP</button>
+            </form>
+            <p class="newsletter-success" id="newsletterSuccess">YOU'RE IN THE CREW.</p>
+          </div>
+        </section>
+      </main>
+
+<footer class="site-footer">
+        <div class="footer-grid">
+          <div>
+<p class="footer-title">FRANCIS.CO</p>
+            <p class="footer-copy">A streetwear label for people who move before sunrise.</p>
+          </div>
+          <div>
+            <p class="footer-title">SHOP</p>
+            <a href="#shop">All Products</a>
+            <a href="#collection">Collections</a>
+          </div>
+          <div>
+            <p class="footer-title">SUPPORT</p>
+            <a href="contact.html">Contact</a>
+            <a href="#">Shipping</a>
+          </div>
+          <div>
+            <p class="footer-title">COMMUNITY</p>
+            <a href="#">Instagram</a>
+            <a href="#">Twitter</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 FRANCIS.CO ALL RIGHTS RESERVED.</p>
+          <p>MADE FOR THE ONES WHO WALK BEFORE SUNRISE</p>
+        </div>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
